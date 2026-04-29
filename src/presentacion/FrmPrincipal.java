@@ -1,16 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/MDIApplication.java to edit this template
- */
+
 package presentacion;
 
 import java.awt.Color;
 import java.awt.Graphics;
 
-/**
- *
- * @author OMEN
- */
+
 public class FrmPrincipal extends javax.swing.JFrame {
 
     /**
